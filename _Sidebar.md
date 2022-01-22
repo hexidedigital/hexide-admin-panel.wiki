@@ -1,5 +1,6 @@
 # Введення:
-* Встановлення
+* [Головна](https://github.com/hexidedigital/hexide-admin-panel/wiki)
+* [Встановлення](https://github.com/hexidedigital/hexide-admin-panel/wiki/Instalation)
 * Налаштування
 * Опис роботи та взаємодії
 
