@@ -1,31 +1,32 @@
 # Введення:
 * [Головна](https://github.com/hexidedigital/hexide-admin-panel/wiki)
-* [Встановлення](https://github.com/hexidedigital/hexide-admin-panel/wiki/Instalation)
-* Налаштування
-* Опис роботи та взаємодії
+* [Встановлення](https://github.com/hexidedigital/hexide-admin-panel/wiki/Installation)
+* [Налаштування](https://github.com/hexidedigital/hexide-admin-panel/wiki/Configurations)
+* [Опис роботи та взаємодії](https://github.com/hexidedigital/hexide-admin-panel/wiki/Descriptions)
 
 # З чого почати:
-* Авторизація
-* База даних
-* Моделі
-* Маршрути
-* Запити
-* Поліси
-* Контролери
-* Сервіси
-* Таблиця
-* Перегляди
-* Меню
-* Локалізації та переклади
+* [Авторизація](https://github.com/hexidedigital/hexide-admin-panel/wiki/Authentication)
+* [База даних](https://github.com/hexidedigital/hexide-admin-panel/wiki/Databases)
+* [Моделі](https://github.com/hexidedigital/hexide-admin-panel/wiki/Models)
+* [Маршрути](https://github.com/hexidedigital/hexide-admin-panel/wiki/Routes)
+* [Запити](https://github.com/hexidedigital/hexide-admin-panel/wiki/Requests)
+* [Поліси](https://github.com/hexidedigital/hexide-admin-panel/wiki/Policies)
+* [Контролери](https://github.com/hexidedigital/hexide-admin-panel/wiki/Controllers)
+* [Сервіси](https://github.com/hexidedigital/hexide-admin-panel/wiki/Services)
+* [Бокова меню](https://github.com/hexidedigital/hexide-admin-panel/wiki/Sidebar-menu)
+* [Локалізації та переклади](https://github.com/hexidedigital/hexide-admin-panel/wiki/localisations-and-translations)
 
 # Різне
-* Консольні команди
-* Ролі та дозволи
-* Конфігурації
-* Javascript API та AlpineJS
-* Компоненти
-* Форми
-* Поля
-* Деплой
-* Трейти
-* Приклади використання
+* [Створення нового модуля](https://github.com/hexidedigital/hexide-admin-panel/wiki/Creating-new-module)
+* [Консольні команди](https://github.com/hexidedigital/hexide-admin-panel/wiki/Console-commands)
+* [Ролі та дозволи](https://github.com/hexidedigital/hexide-admin-panel/wiki/Roles-and-permissions)
+* [Конфігурації](https://github.com/hexidedigital/hexide-admin-panel/wiki/Configutations)
+* [Javascript API та AlpineJS](https://github.com/hexidedigital/hexide-admin-panel/wiki/JS-api-and-alpine-js)
+* [Компоненти](https://github.com/hexidedigital/hexide-admin-panel/wiki/Components)
+* [Таблиці](https://github.com/hexidedigital/hexide-admin-panel/wiki/Tables)
+* [Форми](https://github.com/hexidedigital/hexide-admin-panel/wiki/View-forms)
+* [Поля](https://github.com/hexidedigital/hexide-admin-panel/wiki/Form-fields)
+* [Деплой](https://github.com/hexidedigital/hexide-admin-panel/wiki/Deploy)
+* [Трейти](https://github.com/hexidedigital/hexide-admin-panel/wiki/Traits)
+* [Приклади використання](https://github.com/hexidedigital/hexide-admin-panel/wiki/Examples-of-use)
+* [ToDo list](https://github.com/hexidedigital/hexide-admin-panel/wiki/TodoList)
