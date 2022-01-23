@@ -2,8 +2,6 @@
 
 - [Support](#support)
 - [Composer](#composer)
-- [Support](#support)
-- [Support](#support)
 
 ## Support
 
@@ -16,5 +14,9 @@
 Додати пакет можна наступною командою
 
 ```shell
-php composer require hexide-digital/hexide-admin-panel:2.x-dev
+php composer require hexide-digital/hexide-admin-panel
 ```
+
+
+
+
