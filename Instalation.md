@@ -14,14 +14,9 @@
 Додати пакет можна наступною командою
 
 ```shell
-php composer require hexide-digital/hexide-admin-panel:2.0
+php composer require hexide-digital/hexide-admin-panel
 ```
 
-або поточну гілку
-
-```shell
-php composer require hexide-digital/hexide-admin-panel:2.x-dev
-```
 
 
 
